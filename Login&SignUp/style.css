@@ -1,0 +1,142 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #dce7ff, #f5f7fb);
+  color: #18213d;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+}
+
+.form-card {
+  padding: 32px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 14px 40px #14285f20;
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+  font-size: 28px;
+}
+
+.subtitle {
+  margin: 10px 0 24px;
+  color: #68728a;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 5px;
+  border-radius: 10px;
+  background: #f0f3f9;
+}
+
+.tab {
+  flex: 1;
+  padding: 11px;
+  border-radius: 8px;
+  color: #68728a;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tab.active {
+  background: #ffffff;
+  color: #254fa5;
+  box-shadow: 0 2px 8px #14285f14;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5dbea;
+  border-radius: 9px;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #426ed0;
+  outline: 2px solid #426ed033;
+}
+
+button {
+  margin-top: 14px;
+  padding: 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #254fa5;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #193d88;
+}
+
+.footer-text {
+  margin: 22px 0 0;
+  color: #68728a;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.footer-text a {
+  color: #254fa5;
+}
+
+/* Signup form is shown by default */
+#login {
+  display: none;
+}
+
+/* Show the login form when the Login tab is selected */
+body:has(#login:target) #signup {
+  display: none;
+}
+
+body:has(#login:target) #login {
+  display: grid;
+}
+
+body:has(#login:target) .tab[href="#signup"] {
+  background: transparent;
+  color: #68728a;
+  box-shadow: none;
+}
+
+body:has(#login:target) .tab[href="#login"] {
+  background: #ffffff;
+  color: #254fa5;
+  box-shadow: 0 2px 8px #14285f14;
+}

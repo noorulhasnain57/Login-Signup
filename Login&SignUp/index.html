@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login and Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="form-card">
+      <h1>Create Account</h1>
+      <p class="subtitle">Sign up or log in to continue</p>
+
+      <div class="tabs">
+        <a class="tab active" href="#signup">Sign Up</a>
+        <a class="tab" href="#login">Login</a>
+      </div>
+
+      <form id="signup">
+        <label for="name">Full name</label>
+        <input id="name" type="text" placeholder="Enter your name" required>
+
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Create a password" required>
+
+        <button type="submit">Create Account</button>
+      </form>
+
+      <form id="login">
+        <label for="login-email">Email address</label>
+        <input id="login-email" type="email" placeholder="you@example.com" required>
+
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="footer-text">
+        By continuing, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
